@@ -27,6 +27,11 @@
    ```bash
    pip install -r requirements.txt
    ```
+   Make sure you also install this module
+   ```bash
+   pip install git+https://github.com/deadex-ng/dhis2py.git
+   ```
+
 
 5. **Run the script**
    ```bash
